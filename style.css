@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #26324a;
+  background: #ffffff;
+  line-height: 1.7;
+}
+
+.navbar {
+  background: #172554;
+  padding: 16px 0;
+}
+.navbar .navbar-brand {
+  color: #c4b5fd;
+  font-size: 23px;
+  font-weight: bold;
+}
+.navbar .nav-link {
+  color: #ffffff;
+  margin-left: 12px;
+  transition: 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #c4b5fd;
+}
+
+.home-section {
+  background: linear-gradient(120deg, #eef2ff, #f8f7ff);
+  padding: 130px 0;
+  min-height: 520px;
+}
+.home-section h1 {
+  color: #172554;
+  font-size: 48px;
+}
+.home-section h1 span {
+  color: #7562d9;
+}
+.home-section h3 {
+  color: #64748b;
+}
+.home-section p {
+  color: #526078;
+  font-size: 17px;
+}
+
+section {
+  padding: 70px 0;
+}
+section h2 {
+  color: #172554;
+  text-align: center;
+  margin-bottom: 35px;
+}
+section h2::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: #7562d9;
+  margin: 12px auto;
+  border-radius: 5px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e8e9f5;
+  border-radius: 16px;
+  padding: 22px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-7px);
+}
+.card h4, .card h5 {
+  color: #7562d9;
+}
+
+#skills {
+  background: #f7f7ff;
+}
+#skills .card {
+  text-align: center;
+  font-weight: 600;
+}
+#skills .card:hover {
+  background: #7562d9;
+  color: #ffffff;
+}
+
+#contactForm {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 18px;
+}
+#contactForm label {
+  font-weight: 600;
+}
+#contactForm button {
+  width: 100%;
+}
+
+.profile-img {
+  width: 100%;
+  max-width: 380px;
+  height: 400px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 25px;
+}
+
+footer {
+  background: #172554;
+  color: #ffffff;
+  padding: 35px 0;
+  text-align: center;
+}
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #c4b5fd;
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    padding: 85px 15px;
+    text-align: center;
+  }
+  .home-section h1 {
+    font-size: 34px;
+  }
+  .profile-img {
+    max-width: 260px;
+    height: 280px;
+  }
+}/*# sourceMappingURL=style.css.map */

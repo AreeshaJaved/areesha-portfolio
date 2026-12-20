@@ -1,0 +1,181 @@
+// SCSS Variables
+$primary-color: #172554;
+$secondary-color: #7562d9;
+$text-color: #26324a;
+$light-background: #f7f7ff;
+$white-color: #ffffff;
+
+// Global Styling
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: $text-color;
+    background: $white-color;
+    line-height: 1.7;
+}
+
+// Navbar
+.navbar {
+    background: $primary-color;
+    padding: 16px 0;
+
+    .navbar-brand {
+        color: #c4b5fd;
+        font-size: 23px;
+        font-weight: bold;
+    }
+
+    .nav-link {
+        color: $white-color;
+        margin-left: 12px;
+        transition: 0.3s;
+
+        &:hover {
+            color: #c4b5fd;
+        }
+    }
+}
+
+// Home Section
+.home-section {
+    background: linear-gradient(120deg, #eef2ff, #f8f7ff);
+    padding: 130px 0;
+    min-height: 520px;
+
+    h1 {
+        color: $primary-color;
+        font-size: 48px;
+
+        span {
+            color: $secondary-color;
+        }
+    }
+
+    h3 {
+        color: #64748b;
+    }
+
+    p {
+        color: #526078;
+        font-size: 17px;
+    }
+}
+
+// All Sections
+section {
+    padding: 70px 0;
+
+    h2 {
+        color: $primary-color;
+        text-align: center;
+        margin-bottom: 35px;
+
+        &::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: $secondary-color;
+            margin: 12px auto;
+            border-radius: 5px;
+        }
+    }
+}
+
+// Cards
+.card {
+    background: $white-color;
+    border: 1px solid #e8e9f5;
+    border-radius: 16px;
+    padding: 22px;
+    transition: 0.3s;
+
+    &:hover {
+        transform: translateY(-7px);
+    }
+
+    h4, h5 {
+        color: $secondary-color;
+    }
+}
+
+// Skills
+#skills {
+    background: $light-background;
+
+    .card {
+        text-align: center;
+        font-weight: 600;
+
+        &:hover {
+            background: $secondary-color;
+            color: $white-color;
+        }
+    }
+}
+
+// Contact Form
+#contactForm {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: $white-color;
+    border-radius: 18px;
+
+    label {
+        font-weight: 600;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+// Profile Image
+.profile-img {
+    width: 100%;
+    max-width: 380px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+// Footer
+footer {
+    background: $primary-color;
+    color: $white-color;
+    padding: 35px 0;
+    text-align: center;
+
+    a {
+        color: $white-color;
+        text-decoration: none;
+
+        &:hover {
+            color: #c4b5fd;
+        }
+    }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+    .home-section {
+        padding: 85px 15px;
+        text-align: center;
+
+        h1 {
+            font-size: 34px;
+        }
+    }
+
+    .profile-img {
+        max-width: 260px;
+        height: 280px;
+    }
+}
